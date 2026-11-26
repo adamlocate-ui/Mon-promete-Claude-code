@@ -1,0 +1,105 @@
+<title>Diagnostic SES croisé</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="../assets/course.css">
+
+<header class="top"><div class="in">
+<p class="eyebrow">Leçon 1 · jeudi 26 novembre · 15 min</p>
+<h1>Diagnostic croisé</h1>
+<p class="lede">Avant de réviser, on mesure. 16 questions qui mélangent éco et socio, puis 6 exercices de méthode A-E-I. À la fin, tu sais exactement quoi travailler d'ici lundi.</p>
+<ul class="steps"><li>1. La règle</li><li>2. 16 questions</li><li>3. Méthode A-E-I</li><li>4. Ton bilan</li></ul>
+</div></header>
+
+<main>
+<h2>1. La règle du jour</h2>
+<div class="rule">
+<p><b>Se tester avant de relire.</b> Relire donne l'impression de savoir. Chercher la réponse de mémoire, même en se trompant, est ce qui la fait rester jusqu'à lundi.</p>
+<p>Donc : pas de fiche ouverte pendant le diagnostic. Une erreur ici ne coûte rien, elle te dit quoi revoir.</p>
+</div>
+<p class="meta">Les questions mélangent les deux chapitres exprès : à l'éval, il faut reconnaître tout seul de quelle notion on parle.</p>
+
+<h2>2. Seize questions, sans la fiche</h2>
+<div id="mcq" class="card"></div>
+
+<h2>3. Méthode : A, E ou I ?</h2>
+<p>Sujet d'EC1 : <i>« Distinguez l'analyse des classes sociales de Karl Marx et celle de Max Weber. »</i> Pour chaque phrase de la copie, dis si c'est l'<b>A</b>ffirmation, une <b>E</b>xplication ou une <b>I</b>llustration.</p>
+<div id="tag"></div>
+<h3 style="margin-top:22px">Et l'introduction ?</h3>
+<div id="intro" class="card"></div>
+<p class="cite">Méthode tirée de « Les règles du jeu de l'épreuve composée », le document de ton prof : « définir les termes importants en essayant d'intégrer ces définitions à la réponse (autrement dit, ne pas lister les définitions avant de répondre) ».</p>
+
+<h2>4. Ton bilan</h2>
+<div id="bilan" class="card"><p class="meta">Ton bilan s'affiche ici quand tu as fini les parties 2 et 3.</p></div>
+
+<div class="ask">
+<p style="margin-top:0"><b>À lire ensuite :</b> la section 5 « Les pièges classiques du QCM » de ta <a href="https://claude.ai/artifact/Qw273fjKKUtSzUMyFk3JnG">fiche 4 « Maîtriser – Éco »</a> : 8 lignes, les 8 pièges que ce diagnostic vient de tester. Pour un deuxième regard sur le chapitre éco : <a href="https://www.melchior.fr/revision-du-chapitre-quelles-sont-les-sources-et-les-defis-de-la-croissance-economique">la révision Melchior</a>.</p>
+<p style="margin-bottom:0"><b>Une question ?</b> Une notion floue, une correction que tu ne comprends pas : demande-moi directement dans la conversation. Je suis ton prof pour ces 4 jours.</p>
+</div>
+
+<footer class="nav">
+<a href="https://claude.ai/artifact/Rxzg7HsmPsCXiLeRL3FhMe">Glossaire SES</a>
+<a href="https://claude.ai/artifact/Qw273fjKKUtSzUMyFk3JnG">Tes fiches de cours</a>
+</footer>
+</main>
+
+<script src="../assets/quiz.js"></script>
+<script>
+{
+const Q=[
+{t:"Éco",q:"La croissance économique se mesure par le taux de variation du PIB…",o:["en valeur","en volume","par habitant","en indice"],a:1,e:"En volume, c'est-à-dire sans l'effet de la hausse des prix. En valeur, une simple inflation ferait croire à de la croissance."},
+{t:"Socio",q:"La hiérarchisation des groupes sociaux selon la richesse, le pouvoir et le prestige s'appelle :",o:["structure sociale","mobilité sociale","stratification sociale","identification subjective"],a:2,e:"Structure = répartition en groupes. Stratification = hiérarchisation de ces groupes (Paugam). La confusion entre les deux coûte des points en EC1."},
+{t:"Éco",q:"France 2019 : croissance de 1,5 %, travail 0,7 point, capital 0,7 point. La contribution de la PGF est de :",o:["0,1 point","1,4 point","0,7 point","2,9 points"],a:0,e:"PGF = croissance − travail − capital = 1,5 − 0,7 − 0,7 = 0,1 point."},
+{t:"Socio",q:"Chez Marx, une classe pour soi, c'est une classe en soi qui a en plus :",o:["un prestige social partagé","un niveau de revenu","un diplôme en commun","une conscience de classe"],a:3,e:"En soi = même place dans les rapports de production. Pour soi = + conscience de classe et mobilisation. Les paysans : en soi, pas pour soi."},
+{t:"Éco",q:"Robert Lucas explique la croissance endogène surtout par le capital…",o:["public","humain","technologique","naturel"],a:1,e:"Lucas = humain (éducation, formation). Barro = public (infrastructures). Romer = technologique (R&D)."},
+{t:"Socio",q:"L'approche des classes sociales de Max Weber est :",o:["réaliste et unidimensionnelle","holiste et conflictuelle","nominaliste et pluridimensionnelle","réaliste et conflictuelle"],a:2,e:"Weber : nominaliste, pluridimensionnelle (3 ordres), pas forcément conflictuelle. Marx : réaliste, unidimensionnelle, conflictuelle."},
+{t:"Éco",q:"Pour Solow (1956), le progrès technique est :",o:["exogène","endogène","cumulatif","institutionnel"],a:0,e:"Exogène : il « tombe du ciel », c'est le résidu. L'endogène, c'est Romer, Lucas et Barro."},
+{t:"Socio",q:"L'aristocrate ruiné et le nouveau riche illustrent, chez Weber :",o:["une classe pour soi","une société en sablier","une hausse des inégalités","des positions non congruentes"],a:3,e:"On peut être haut dans un ordre (le prestige) et bas dans un autre (l'économique)."},
+{t:"Éco",q:"Le PIB augmente de 2 % une année, puis de 3 % l'année suivante. La hausse totale est de :",o:["5 %","6 %","5,06 %","6,06 %"],a:2,e:"On multiplie les coefficients : 1,02 × 1,03 = 1,0506, soit + 5,06 %. On n'additionne jamais les taux."},
+{t:"Socio",q:"L'hétérogénéité des conditions de vie à l'intérieur d'une même classe, c'est :",o:["la distance inter-classes","la distance intra-classes","la stratification sociale","une identification subjective"],a:1,e:"Intra = à l'intérieur d'une classe. Inter = entre des classes différentes. La distance intra-classes augmente depuis le milieu des années 1980."},
+{t:"Éco",q:"L'effet rebond (Jevons) est un argument en faveur de :",o:["la soutenabilité faible","la croissance extensive","la destruction créatrice","la soutenabilité forte"],a:3,e:"Un bien plus économe est plus utilisé, donc l'innovation ne suffit pas : argument de la soutenabilité forte. La courbe de Kuznets, elle, sert la soutenabilité faible."},
+{t:"Socio",q:"Louis Chauvel défend la thèse :",o:["du retour des classes sociales","de la fin des classes sociales","de la moyennisation de la société","de l'individualisation des identités"],a:0,e:"Chauvel : salaires stagnants depuis 1975, patrimoines de 1 à 70, société en sablier."},
+{t:"Éco",q:"Pour Acemoglu et Robinson, les institutions favorables à la croissance sont :",o:["extractives","informelles","exogènes","inclusives"],a:3,e:"Inclusives (démocratie, propriété protégée) : elles incitent à innover. Extractives : une élite capte la richesse."},
+{t:"Socio",q:"Selon la Sofres, l'identification à la classe ouvrière passe, de 1966 à 2015, de :",o:["13 % à 38 %","23 % à 6 %","61 % à 65 %","40 % à 64 %"],a:1,e:"13 → 38 % : classe moyenne. 61 → 65 % : se sentir d'une classe. 40 → 64 % : lutte des classes jugée réelle (1964-2013)."},
+{t:"Éco",q:"Une croissance due à davantage de travail et de capital est une croissance :",o:["extensive","intensive","endogène","exogène"],a:0,e:"Extensive = plus de facteurs de production. Intensive = meilleure productivité (la PGF)."},
+{t:"Socio",q:"EC2 : la part des ouvriers passe de 29,9 % en 1982 à 18,6 % en 2023. Tu écris qu'elle baisse de :",o:["11,3 %","48,5 points","11,3 points","1,6 point"],a:2,e:"Un écart entre deux pourcentages se dit en points : 29,9 − 18,6 = 11,3 points. Écrire « 11,3 % » est l'erreur la plus fréquente en question 1."}];
+
+const T=[
+{s:"Marx et Weber proposent deux analyses opposées des classes sociales, ces grands groupes d'individus qui occupent une position proche dans la hiérarchie sociale.",a:"A",e:"Elle reprend la consigne en une phrase, et la définition de « classe sociale » est glissée dedans."},
+{s:"Pour Marx, une classe se définit d'abord par sa place dans les rapports de production : posséder ou non les moyens de production.",a:"E",e:"C'est un critère, donc un mécanisme : on explique comment Marx construit une classe."},
+{s:"Ainsi, les paysans français du XIXe siècle forment une classe en soi, mais pas une classe pour soi, car ils n'ont pas conscience d'intérêts communs.",a:"I",e:"Un cas précis qui montre l'idée : c'est l'exemple attendu pour Marx."},
+{s:"Pour Weber, au contraire, la société est hiérarchisée selon trois ordres : économique (les classes), social (les groupes de statut) et politique (les partis).",a:"E",e:"Encore un mécanisme : comment Weber découpe la société."},
+{s:"Un aristocrate ruiné garde un prestige élevé alors que sa position économique est devenue basse.",a:"I",e:"Un exemple concret de positions non congruentes entre les ordres."}];
+
+const INTRO=[{t:"Méthode",q:"Laquelle de ces deux introductions d'EC1 respecte la méthode de ton prof ?",o:["Définition : une classe sociale est un grand groupe proche dans la hiérarchie sociale. Marx et Weber analysent ces classes.","Marx et Weber analysent différemment les classes sociales, ces grands groupes qui occupent une position proche dans la hiérarchie."],a:1,e:"La 2e intègre la définition dans l'affirmation. La 1re liste la définition avant de répondre, ce que ton prof demande d'éviter."}];
+
+const R={};
+const done=()=>{if(!R.mcq||!R.tag||!R.intro)return;bilan()};
+SES.mcq(document.getElementById("mcq"),Q,r=>{R.mcq=r;document.getElementById("mcq").innerHTML='<p class="meta">Partie 2 terminée : '+r.filter(x=>x.ok).length+' / 16. Continue avec la partie 3.</p>';done()});
+SES.tagger(document.getElementById("tag"),T,["A","E","I"],r=>{R.tag=r;done()});
+SES.mcq(document.getElementById("intro"),INTRO,r=>{R.intro=r;document.getElementById("intro").innerHTML='<p class="meta">'+(r[0].ok?"Juste : la définition est intégrée à l'affirmation.":"La bonne était la 2e : la définition doit être intégrée à l'affirmation, pas listée avant.")+'</p>';done()});
+
+function bilan(){
+ const all=[...R.mcq,...R.tag,...R.intro];
+ const sc=t=>{const l=all.filter(x=>x.t===t);return [l.filter(x=>x.ok).length,l.length]};
+ const [e,eN]=sc("Éco"),[s,sN]=sc("Socio"),[m,mN]=sc("Méthode");
+ const miss=all.filter(x=>!x.ok);
+ const short=q=>q.length>70?q.slice(0,67)+"…":q;
+ const prio=[];
+ if(e<7)prio.push("<li><b>Éco :</b> relis les 8 pièges de ta fiche 4 (section 5), puis fais le QCM éco de ta page d'entraînement, comme prévu dans ton planning.</li>");
+ if(s<7)prio.push("<li><b>Socio :</b> fais tout le paquet de flashcards socio ce soir, pas seulement demain.</li>");
+ if(m<mN)prio.push("<li><b>Méthode :</b> relis le corrigé de l'EC1 sujet 3 (Marx vs Weber) de ta page d'entraînement et repère les A, E et I.</li>");
+ if(!prio.length)prio.push("<li>Rien de rouge : tu peux passer directement au défi ci-dessous.</li>");
+ const code="Diagnostic SES (leçon 1) — Éco "+e+"/"+eN+" · Socio "+s+"/"+sN+" · Méthode "+m+"/"+mN+(miss.length?"\nRatés :\n- "+miss.map(x=>"["+x.t+"] "+short(x.q)).join("\n- "):"\nAucune erreur.");
+ const b=document.getElementById("bilan");
+ b.innerHTML='<div class="scroll"><table><tr><th>Partie</th><th class="n">Score</th></tr>'+
+  '<tr><td>Éco (QCM de lundi)</td><td class="n">'+e+' / '+eN+'</td></tr><tr><td>Socio (EC1 et EC2 de lundi)</td><td class="n">'+s+' / '+sN+'</td></tr><tr><td>Méthode A-E-I</td><td class="n">'+m+' / '+mN+'</td></tr></table></div>'+
+  '<h3 style="margin-top:18px">Ta priorité ce soir</h3><ul>'+prio.join("")+'</ul>'+
+  '<h3>Le défi : ton premier EC1 corrigé</h3><p>Chrono de 35 min, sur papier, sans la fiche : <i>« Montrez que plusieurs facteurs structurent et hiérarchisent l\'espace social. »</i> C\'est le sujet qui colle à ton planning de jeudi (les 7 facteurs). Ensuite, recopie ta copie ou envoie-la en photo dans la conversation : je la corrige sur 4 points avec la grille A-E-I.</p>'+
+  '<p><b>Avant ça, colle-moi ce bilan</b> dans la conversation pour que je cale la leçon 2 sur tes erreurs :</p>'+
+  '<textarea id="code" readonly>'+SES.esc(code)+'</textarea><div class="row" style="margin-top:10px"><button id="cp">Copier mon bilan</button></div>';
+ SES.copy(document.getElementById("cp"),document.getElementById("code"));
+ b.scrollIntoView({behavior:"smooth",block:"start"});
+}
+}
+</script>
