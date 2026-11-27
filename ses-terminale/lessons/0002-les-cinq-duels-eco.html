@@ -1,0 +1,113 @@
+<title>Les cinq duels de l'éco</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="../assets/course.css">
+<style>
+.duel td:first-child{font-weight:700;width:22%}
+.duel td{width:39%}
+.hook{display:block;margin-top:6px;font-size:14px;color:var(--red);font-weight:700}
+</style>
+
+<header class="top"><div class="in">
+<p class="eyebrow">Leçon 2 · vendredi 27 novembre · 15 min</p>
+<h1>Les cinq duels de l'éco</h1>
+<p class="lede">Ton diagnostic : 3/8 en éco, et chaque erreur est une confusion entre deux notions qui vont par paires. Le QCM de lundi est construit sur ces paires. Ici, tu apprends les 5 duels, puis tu les retrouves de mémoire.</p>
+<ul class="steps"><li>1. Les 5 duels</li><li>2. Trier</li><li>3. 13 questions</li><li>4. Bilan</li></ul>
+</div></header>
+
+<main>
+<h2>1. Les cinq duels</h2>
+<p>Lis le tableau une fois, lentement, en t'arrêtant sur la phrase rouge de chaque ligne. C'est elle qui te fera retrouver la bonne colonne le jour J.</p>
+<div class="scroll"><table class="duel">
+<tr><th>Duel</th><th>Côté 1</th><th>Côté 2</th></tr>
+<tr><td>Mesurer la croissance</td><td><b>PIB en volume</b> (réel) : sans l'effet de la hausse des prix. C'est lui qui mesure la croissance.</td><td><b>PIB en valeur</b> (nominal) : aux prix courants, gonflé par l'inflation.<span class="hook">Volume = vraies quantités. Valeur = quantités × prix.</span></td></tr>
+<tr><td>Sources</td><td><b>Extensive</b> : plus de facteurs (travail et capital).</td><td><b>Intensive</b> : plus de productivité (la PGF), avec les mêmes facteurs.<span class="hook">Extensive = on étend les quantités. Intensive = on intensifie l'efficacité.</span></td></tr>
+<tr><td>Progrès technique</td><td><b>Exogène</b> : Solow (1956). Il « tombe du ciel », c'est le résidu, la « mesure de notre ignorance ».</td><td><b>Endogène</b> : produit par l'économie elle-même. Romer (R&amp;D), Lucas (capital humain), Barro (capital public).<span class="hook">Romer = Recherche · Lucas = Lycée · Barro = Bitume (routes)</span></td></tr>
+<tr><td>Institutions (North : les règles du jeu)</td><td><b>Inclusives</b> : démocratie, propriété protégée. Elles incitent à investir et innover, donc à croître.</td><td><b>Extractives</b> : une élite capte la richesse. Personne n'a intérêt à innover.<span class="hook">Acemoglu et Robinson : inclusives = croissance.</span></td></tr>
+<tr><td>Soutenabilité</td><td><b>Faible</b> (optimiste) : le capital naturel peut être remplacé par d'autres capitaux. Arguments : règle de Hartwick, courbe de Kuznets.</td><td><b>Forte</b> (pessimiste) : le capital naturel est irremplaçable. Arguments : effet rebond (Jevons), rapport Meadows (1972).<span class="hook">Faible = Foi dans le progrès. Forte = Frein, on protège la nature.</span></td></tr>
+</table></div>
+<p class="cite">Définitions et auteurs : ta <a href="https://claude.ai/artifact/Qw273fjKKUtSzUMyFk3JnG">fiche 4 « Maîtriser – Éco »</a>, sections 1, 2 et 5. Tout est aussi dans le <a href="https://claude.ai/artifact/Rxzg7HsmPsCXiLeRL3FhMe#eco">glossaire</a>.</p>
+
+<div class="rule"><p><b>Maintenant, ne remonte plus voir le tableau.</b> L'effort pour retrouver la réponse, c'est ce qui la fixe dans ta mémoire.</p></div>
+
+<h2>2. Trie de mémoire</h2>
+<h3>Exogène ou endogène ?</h3>
+<div id="t1"></div>
+<h3 style="margin-top:22px">Soutenabilité faible ou forte ?</h3>
+<div id="t2"></div>
+
+<h2>3. Treize questions de QCM</h2>
+<p class="meta">De nouvelles questions sur tes erreurs, et 2 questions de socio pour revoir tes ratés d'hier.</p>
+<div id="mcq" class="card"></div>
+
+<h2>4. Ton bilan</h2>
+<div id="bilan" class="card"><p class="meta">Ton bilan s'affiche ici quand tu as fini les parties 2 et 3.</p></div>
+
+<div class="ask">
+<p style="margin-top:0"><b>À lire ensuite :</b> <a href="https://www.melchior.fr/revision-du-chapitre-quelles-sont-les-sources-et-les-defis-de-la-croissance-economique">la révision Melchior du chapitre croissance</a>, un site de référence pour les profs de SES. Lis seulement les parties sur le progrès technique endogène et la soutenabilité.</p>
+<p style="margin-bottom:0"><b>Une question ?</b> Si un duel reste flou (par exemple : pourquoi la courbe de Kuznets est un argument « optimiste »), demande-moi dans la conversation.</p>
+</div>
+
+<footer class="nav">
+<a href="https://claude.ai/artifact/CdEaHy1rBpMUyt4whV1bUd">Leçon 1 : Diagnostic croisé</a>
+<a href="https://claude.ai/artifact/Rxzg7HsmPsCXiLeRL3FhMe">Glossaire SES</a>
+<a href="https://claude.ai/artifact/Qw273fjKKUtSzUMyFk3JnG">Tes fiches de cours</a>
+</footer>
+</main>
+
+<script src="../assets/quiz.js"></script>
+<script>
+{
+const T1=[
+{s:"Robert Solow (1956)",a:"Exogène",e:"Solow : le progrès technique vient de l'extérieur du modèle."},
+{s:"Paul Romer et la recherche-développement",a:"Endogène",e:"Romer : la R&D est un choix des entreprises, donc le progrès est produit par l'économie."},
+{s:"Le progrès technique « tombe du ciel »",a:"Exogène",e:"C'est l'image de l'exogène : personne ne le produit."},
+{s:"Le capital humain de Lucas",a:"Endogène",e:"Lucas : se former est un investissement qui produit le progrès."},
+{s:"Le résidu, « mesure de notre ignorance »",a:"Exogène",e:"Solow appelle ainsi la part de la croissance qu'il n'explique pas."},
+{s:"Des externalités positives rendent la croissance auto-entretenue",a:"Endogène",e:"C'est le cœur de la croissance endogène : la croissance finance le progrès, qui relance la croissance."}];
+const T2=[
+{s:"Le capital naturel peut être remplacé par d'autres capitaux",a:"Faible",e:"C'est la définition même de la soutenabilité faible."},
+{s:"L'effet rebond (paradoxe de Jevons)",a:"Forte",e:"Une voiture plus économe est plus utilisée : l'innovation ne suffit pas. Argument de la soutenabilité forte."},
+{s:"La courbe environnementale de Kuznets",a:"Faible",e:"La pollution baisserait quand le pays s'enrichit : argument optimiste, donc faible."},
+{s:"La règle de Hartwick",a:"Faible",e:"On compense la nature détruite en réinvestissant ses revenus : on suppose que les capitaux sont substituables."},
+{s:"Le capital naturel est irremplaçable",a:"Forte",e:"C'est la définition de la soutenabilité forte."},
+{s:"Le rapport Meadows (1972) sur les limites de la croissance",a:"Forte",e:"Il alerte sur les limites physiques de la planète : vision pessimiste."}];
+const Q=[
+{t:"Éco",q:"Le PIB en valeur augmente de 4 % et les prix de 3 %. La croissance (en volume) est d'environ :",o:["1 %","4 %","7 %","3 %"],a:0,e:"Volume ≈ valeur − hausse des prix : 4 − 3 ≈ 1 %. Mesurée en valeur, l'inflation passerait pour de la croissance."},
+{t:"Éco",q:"Quel PIB retire l'effet de la hausse des prix ?",o:["le PIB nominal","le PIB en valeur","le PIB réel","le PIB courant"],a:2,e:"Réel = en volume. Nominal = en valeur = aux prix courants."},
+{t:"Éco",q:"Un pays investit massivement dans l'école et la formation. Quel auteur cela illustre-t-il ?",o:["Paul Romer","Robert Barro","Robert Solow","Robert Lucas"],a:3,e:"Lucas = capital humain (Lycée). Romer = R&D. Barro = capital public."},
+{t:"Éco",q:"La construction de routes et de réseaux par l'État relève du capital :",o:["public","humain","technologique","naturel"],a:0,e:"Barro = capital public (Bitume). Il crée des externalités positives pour les entreprises."},
+{t:"Éco",q:"Chez Solow, la part de la croissance que le travail et le capital n'expliquent pas s'appelle :",o:["la plus-value","le résidu","l'externalité","le rendement"],a:1,e:"Le résidu = la PGF, attribuée à un progrès technique exogène. La plus-value, c'est Marx."},
+{t:"Éco",q:"Ce qui distingue la croissance endogène du modèle de Solow :",o:["le progrès technique y vient de l'extérieur","le capital y a des rendements décroissants","la population y ramène à la subsistance","le progrès technique y naît de l'économie"],a:3,e:"Endogène = produit par les choix des agents (R&D, éducation, infrastructures)."},
+{t:"Éco",q:"Une petite élite capte les richesses et la propriété n'est pas protégée. Les institutions sont :",o:["inclusives","extractives","exogènes","formelles"],a:1,e:"Extractives : personne n'a intérêt à investir ou innover, donc la croissance est faible (Acemoglu et Robinson)."},
+{t:"Éco",q:"Pour Douglass North, les institutions sont :",o:["les administrations de l'État français","les grandes entreprises les plus innovantes","les règles qui encadrent les comportements","les syndicats et les partis politiques"],a:2,e:"Règles formelles (lois, droits de propriété) et informelles (normes)."},
+{t:"Éco",q:"Les voitures consomment moins, mais on roule davantage : la consommation totale d'essence augmente. C'est :",o:["le paradoxe de Jevons","le paradoxe de Solow","la règle de Hartwick","la courbe de Kuznets"],a:0,e:"L'effet rebond = paradoxe de Jevons. Le paradoxe de Solow concerne les ordinateurs absents des statistiques de productivité."},
+{t:"Éco",q:"« La pollution baisse quand le niveau de vie augmente » (courbe de Kuznets) : cet argument sert :",o:["la soutenabilité forte","la soutenabilité faible","la croissance zéro","le rapport Meadows"],a:1,e:"Argument optimiste : la croissance finirait par réparer l'environnement. Donc soutenabilité faible."},
+{t:"Éco",q:"La règle de Hartwick (réinvestir les revenus tirés des ressources naturelles) relève de :",o:["la soutenabilité forte","la croissance extensive","la soutenabilité faible","la destruction créatrice"],a:2,e:"Elle suppose qu'un autre capital peut remplacer la nature détruite : soutenabilité faible."},
+{t:"Socio · rappel",q:"« Répartition de la population en groupes sociaux différenciés » : c'est la définition de la…",o:["stratification sociale","structure sociale","mobilité sociale","identification subjective"],a:1,e:"Structure = répartition. Stratification = hiérarchisation de ces groupes. Tu l'avais ratée hier : si c'est juste aujourd'hui, c'est en train de rester."},
+{t:"Socio · rappel",q:"Louis Chauvel représente la société française comme :",o:["une toupie","une pyramide","un losange","un sablier"],a:3,e:"Sablier = polarisation, retour des classes (Chauvel). Toupie = moyennisation (Mendras). Ne les inverse pas."}];
+
+const R={};
+const done=()=>{if(R.t1&&R.t2&&R.mcq)bilan()};
+SES.tagger(document.getElementById("t1"),T1,["Exogène","Endogène"],r=>{R.t1=r;done()},"Tri");
+SES.tagger(document.getElementById("t2"),T2,["Faible","Forte"],r=>{R.t2=r;done()},"Tri");
+SES.mcq(document.getElementById("mcq"),Q,r=>{R.mcq=r;document.getElementById("mcq").innerHTML='<p class="meta">Partie 3 terminée : '+r.filter(x=>x.ok).length+' / 13.</p>';done()});
+
+function bilan(){
+ const all=[...R.t1,...R.t2,...R.mcq];
+ const ok=l=>l.filter(x=>x.ok).length;
+ const tri=[...R.t1,...R.t2],eco=R.mcq.filter(x=>x.t==="Éco"),soc=R.mcq.filter(x=>x.t!=="Éco");
+ const miss=all.filter(x=>!x.ok);
+ const short=q=>q.length>70?q.slice(0,67)+"…":q;
+ const code="Leçon 2 (duels éco) — Tri "+ok(tri)+"/12 · QCM éco "+ok(eco)+"/11 · Rappel socio "+ok(soc)+"/2"+(miss.length?"\nRatés :\n- "+miss.map(x=>"["+x.t+"] "+short(x.q)).join("\n- "):"\nAucune erreur.");
+ const b=document.getElementById("bilan");
+ b.innerHTML='<div class="scroll"><table><tr><th>Partie</th><th class="n">Score</th></tr><tr><td>Tri des duels</td><td class="n">'+ok(tri)+' / 12</td></tr><tr><td>QCM éco</td><td class="n">'+ok(eco)+' / 11</td></tr><tr><td>Rappel socio</td><td class="n">'+ok(soc)+' / 2</td></tr></table></div>'+
+ '<p>'+(ok(eco)>=9?"Hier 3/8, aujourd'hui "+ok(eco)+"/11 : les duels tiennent. Demain, ton QCM éco complet de la page d'entraînement doit le confirmer.":"Encore fragile. Ce soir, recopie le tableau des 5 duels de mémoire sur une feuille blanche, puis corrige en rouge.")+'</p>'+
+ '<h3>Ensuite, aujourd\'hui</h3><ol><li>Le QCM éco complet de ta page d\'entraînement (30 questions, 30 min). Note ton score.</li><li><b>Ton EC1 de vendredi</b> (sujet 3 de ton planning) : <i>« Distinguez l\'analyse des classes sociales de Karl Marx et celle de Max Weber. »</i> 35 min sur papier, sans la fiche, puis tape-la ou envoie-la en photo : je la corrige sur 4 points.</li></ol>'+
+ '<p><b>Colle-moi ce bilan</b>, avec ton score au QCM complet :</p><textarea id="code" readonly>'+SES.esc(code)+'</textarea><div class="row" style="margin-top:10px"><button id="cp">Copier mon bilan</button></div>';
+ SES.copy(document.getElementById("cp"),document.getElementById("code"));
+ b.scrollIntoView({behavior:"smooth",block:"start"});
+}
+}
+</script>

@@ -1,6 +1,6 @@
 /* Composants de quiz partagés par toutes les leçons SES.
    SES.mcq(el, questions, onDone)   questions: [{t:"Éco", q:"…", o:["…"], a:indexBonneRéponse, e:"explication"}]
-   SES.tagger(el, items, labels, onDone)   items: [{s:"phrase", a:"A", e:"explication"}]
+   SES.tagger(el, items, labels, onDone, topic?)   items: [{s:"phrase", a:"A", e:"explication"}]
    onDone reçoit [{t, q, ok}] */
 window.SES = (function () {
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
@@ -30,7 +30,8 @@ window.SES = (function () {
     show();
   }
 
-  function tagger(el, items, labels, onDone) {
+  function tagger(el, items, labels, onDone, topic) {
+    topic = topic || "Méthode";
     var res = [], left = items.length;
     el.innerHTML = items.map(function (x, n) {
       return '<div class="sent" data-n="' + n + '"><p>' + esc(x.s) + '</p><div class="row">' +
@@ -42,7 +43,7 @@ window.SES = (function () {
       box.querySelectorAll("button").forEach(function (b) {
         b.onclick = function () {
           var ok = b.dataset.l === x.a;
-          res.push({ t: "Méthode", q: x.s, ok: ok });
+          res.push({ t: topic, q: x.s, ok: ok });
           box.querySelectorAll("button").forEach(function (o) { o.disabled = true; if (o.dataset.l === x.a) { o.classList.remove("ghost"); } });
           box.classList.add(ok ? "done-ok" : "done-ko");
           box.querySelector(".fb").innerHTML = '<div class="expl"><b>' + (ok ? "Juste : " : "Non, c'est " ) + esc(x.a) + '.</b> ' + esc(x.e) + '</div>';
